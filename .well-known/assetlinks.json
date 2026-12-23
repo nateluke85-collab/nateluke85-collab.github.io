@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.droidpilot.ai",
+      "sha256_cert_fingerprints": [
+        "15:67:DE:A9:1F:3D:0E:5D:A2:45:40:B9:4A:A2:2F:6A:A9:03:79:6B:99:FF:9D:19:68:85:AB:66:43:21:7E:7D"
+      ]
+    }
+  }
+]
